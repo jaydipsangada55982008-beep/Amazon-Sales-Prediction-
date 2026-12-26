@@ -3,7 +3,7 @@ import pandas as pd
 import joblib
 from pathlib import Path
 
-st.set_page_config(page_title="Amazon Sales Amount Predictor", page_icon="📦", layout="wide")
+st.set_page_config(page_title=" Prodcut Amount Predictor", page_icon="📦", layout="wide")
 
 MODEL_PATH = Path(__file__).parent / "amazon_sales_model.pkl"
 
