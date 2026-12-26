@@ -15,7 +15,7 @@ def load_model():
         )
     return joblib.load(MODEL_PATH)
 
-st.title("📦 Amazon Sales Amount Predictor")
+st.title("📦 Product Amount Predictor")
 st.write(
     "Upload a CSV containing the same input features used to train your "
     "Random Forest model. The app predicts Amount for each row."
